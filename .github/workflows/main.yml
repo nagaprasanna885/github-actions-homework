@@ -34,3 +34,7 @@ jobs:
 
       - name: Pipeline success
         run: echo "CI pipeline completed successfully!"
+              
+      - name: Failure notification
+        if: failure()
+        run: echo "Pipeline failed. Review the logs."
