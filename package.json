@@ -1,0 +1,9 @@
+{
+  "name": "github-actions-homework",
+  "version": "1.0.0",
+  "description": "GitHub Actions CI practice project",
+  "scripts": {
+    "build": "node --check app.js",
+    "test": "node test.js"
+  }
+}
